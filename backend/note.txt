@@ -1,0 +1,27 @@
+Node
+Express
+Req res circle
+http protocol - 
+http methods - GET, POST, PUT, PATCH, DELETE
+nodemon
+API - 
+Postman - 
+env - 
+
+req.body --- url encode - decode - 
+
+MVC - Model, View, Controller
+
+Middlewares - req, res, next - Application level, Router level, Build-in, Third-party, Error handling
+
+mongodb - NoSQL based -Object, Optional schema   Vs SQL Based - table, structure
+
+mongoose - ODM - 
+
+database -> collections - documents
+
+password hash - encrypt - bcrypt -salt round - 123 - hfjjsdhfjkshfjahfjksadhfkjsahfjks
+
+Status code - 200 - 299, 300 - 399, 400 - 499, 500 - 599
+
+Authentication / Authorization - jwt 

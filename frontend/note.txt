@@ -1,0 +1,43 @@
+React - Library Js - JSX ----> Js + XML 
+
+Advantage of JSX - JS + html 
+
+Facebook 
+
+SPA - Single Page Application - feature 
+
+vite - bundling / webpack 
+
+React - components - building blocks 
+
+<> - fragment 
+
+component - return single parent, functions return html 
+
+entry point - main.jsx 
+
+App - base component
+
+npm - 
+
+Styling - Inline / Internal, External 
+
+props - CONS - Props drilling, Uni-directional 
+
+Hooks - useState
+
+State - Immutable 
+
+Type of components - Class based - stateful vs Function based - stateless - 16.8 - hooks 
+
+Routing - react-router-dom 
+ 
+Global state - Context - Build in, SImple state -  Redux state management tool - Third party, Complex, dev tools
+
+Protected route / Authenticated route 
+
+/*
+    Virtual DOM - faster 
+    Reconciliation / Diffing 
+    bundling
+*/
